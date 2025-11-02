@@ -24,9 +24,15 @@ The game includes features like **step counting**, **timer**, **pause/resume**, 
 1. The puzzle consists of **8 numbered tiles (1–8)** and **one empty space**.  
 2. Click a tile adjacent to the empty space to **slide it** into the empty spot.  
 3. Continue sliding until the tiles are arranged as:
-<pre> ``` 1 2 3 4 5 6 7 8 [ ] ``` </pre>
-4. The game ends when the above order is achieved.  
-5. A dialog box will appear showing your total **steps** and whether you’ve achieved a **new best score**.
+$$
+I = \begin{bmatrix}
+1 & 2 & 3 \\
+4 & 5 & 6\\
+7 & 8
+\end{bmatrix}
+$$
+5. The game ends when the above order is achieved.  
+6. A dialog box will appear showing your total **steps** and whether you’ve achieved a **new best score**.
 
 ---
 
