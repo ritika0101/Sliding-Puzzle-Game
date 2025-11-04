@@ -1,3 +1,7 @@
+<!--
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+-->
+
 # Sliding-Puzzle-Game
 
 A classic **3×3 Sliding Puzzle Game** implemented in **Java AWT**, where the player must arrange numbered tiles (1–8) in order by sliding them into the empty space.  
@@ -48,6 +52,9 @@ $$
 
 **Footer Panel:**  
 - Contains **Reset** and **Restart** buttons.  
+
+<img width="350" height="500" alt="game1" src="https://github.com/user-attachments/assets/ef97c76d-fd12-4405-809e-4304bac5532d" />
+
 
 ---
 
